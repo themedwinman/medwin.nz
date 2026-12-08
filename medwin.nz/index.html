@@ -1,517 +1,127 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#232019" />
-    <meta
-      name="description"
-      content="Oli Medwin — AUT cybersecurity and networks student in Auckland, building toward cybersecurity and AI development roles. Authentication, self-hosted infrastructure, and AI/MCP integration."
-    />
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3eee5">
+<meta name="description" content="Oli Medwin. Cybersecurity and Networks student at AUT, security intern at Fingermark, drummer, and owner of a frankly unreasonable homelab.">
+<meta property="og:title" content="Oli Medwin">
+<meta property="og:description" content="Cybersecurity and Networks student at AUT, security intern at Fingermark, drummer.">
+<meta property="og:url" content="https://medwin.nz/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<title>Oli Medwin</title>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="mark">Oli Medwin</div>
+    <nav class="top">
+      <a href="#projects">Projects</a><a href="#uni">Uni</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="style.css" />
-    <noscript>
-      <style>
-        .reveal, .reveal-children > * { opacity: 1 !important; transform: none !important; }
-      </style>
-    </noscript>
-    <title>Oli Medwin — Cybersecurity &amp; AI</title>
-  </head>
-  <body>
-    <header class="nav" id="nav">
-      <div class="container nav-inner">
-        <a href="#top" class="nav-mark" aria-label="Oli Medwin — back to top">
-          Oli Medwin<span class="dot" aria-hidden="true"></span>
-        </a>
-        <nav aria-label="Primary">
-          <ul class="nav-links" id="nav-links">
-            <li><a class="nav-link" href="#about" data-num="01" data-target="about">About</a></li>
-            <li><a class="nav-link" href="#projects" data-num="02" data-target="projects">Work</a></li>
-            <li><a class="nav-link" href="#skills" data-num="03" data-target="skills">Skills</a></li>
-            <li><a class="nav-link" href="#contact" data-num="04" data-target="contact">Contact</a></li>
-          </ul>
-        </nav>
-        <a href="#contact" class="nav-cta">Get in touch</a>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-          <span class="nav-toggle-bars" aria-hidden="true">
-            <span></span><span></span><span></span>
-          </span>
-        </button>
-      </div>
-    </header>
-
-    <main id="top">
-      <!-- =========================================================
-           Hero
-           ========================================================= -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="container hero-grid">
-          <div class="hero-lead">
-            <p class="hero-prompt">
-              <span class="hero-prompt-user" aria-hidden="true">oli@medwin</span>
-              <span class="hero-prompt-path" aria-hidden="true">~</span>
-              <span class="hero-prompt-sign" aria-hidden="true">%</span>
-              <span class="hero-typed">whoami</span>
-            </p>
-            <h1 class="hero-title" id="hero-title">
-              Kia ora, I&rsquo;m <span class="accent">Oli.</span><span class="caret" aria-hidden="true"></span>
-            </h1>
-            <p class="hero-tagline">
-              A Cybersecurity and Networks major in Auckland, Aotearoa New Zealand, building and running self-hosted infrastructure &mdash; and increasingly, agentic AI development on top of it.
-            </p>
-            <ul class="hero-meta">
-              <li>Auckland, NZ</li>
-              <li>AUT BCIS · Cybersecurity</li>
-              <li>Graduating 2027</li>
-              <li>GPA 7.41 / 9.0</li>
-            </ul>
-            <a href="#projects" class="hero-cta">
-              <span>View my work</span>
-              <span class="arrow" aria-hidden="true"></span>
-            </a>
-          </div>
-
-          <aside class="hero-aside" aria-label="Direct contact">
-            <p class="hero-aside-label">Reach me directly</p>
-            <ul class="hero-contacts">
-              <li>
-                <a class="hero-contact" href="mailto:oli@medwin.nz">
-                  <span class="label">Email</span>
-                  <span class="value">oli@medwin.nz</span>
-                </a>
-              </li>
-              <li>
-                <a class="hero-contact" href="https://github.com/themedwinman">
-                  <span class="label">Github</span>
-                  <span class="value">themedwinman</span>
-                </a>
-              </li>
-              <li>
-                <a class="hero-contact" href="https://www.linkedin.com/in/olivermedwin/" target="_blank" rel="noopener">
-                  <span class="label">LinkedIn</span>
-                  <span class="value">olivermedwin</span>
-                </a>
-              </li>
-            </ul>
-          </aside>
-        </div>
-
-        <span class="hero-scroll-cue" aria-hidden="true">Scroll</span>
-      </section>
-
-      <!-- =========================================================
-           Status ticker (decorative)
-           ========================================================= -->
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span class="ticker-group">
-            <span>Authentication</span><span class="ticker-dot">·</span>
-            <span>OAuth</span><span class="ticker-dot">·</span>
-            <span>RBAC</span><span class="ticker-dot">·</span>
-            <span>WireGuard</span><span class="ticker-dot">·</span>
-            <span>Tailscale</span><span class="ticker-dot">·</span>
-            <span>Pi-hole DNS</span><span class="ticker-dot">·</span>
-            <span>Linux</span><span class="ticker-dot">·</span>
-            <span>Docker</span><span class="ticker-dot">·</span>
-            <span>Vaultwarden</span><span class="ticker-dot">·</span>
-            <span>TCP/IP</span><span class="ticker-dot">·</span>
-            <span>Homelab</span><span class="ticker-dot">·</span>
-            <span>Network security</span><span class="ticker-dot">·</span>
-            <span>Model Context Protocol</span><span class="ticker-dot">·</span>
-            <span>Agentic AI</span><span class="ticker-dot">·</span>
-            <span>AI integration &amp; development</span><span class="ticker-dot">·</span>
-          </span>
-          <span class="ticker-group">
-            <span>Authentication</span><span class="ticker-dot">·</span>
-            <span>OAuth</span><span class="ticker-dot">·</span>
-            <span>RBAC</span><span class="ticker-dot">·</span>
-            <span>WireGuard</span><span class="ticker-dot">·</span>
-            <span>Tailscale</span><span class="ticker-dot">·</span>
-            <span>Pi-hole DNS</span><span class="ticker-dot">·</span>
-            <span>Linux</span><span class="ticker-dot">·</span>
-            <span>Docker</span><span class="ticker-dot">·</span>
-            <span>Vaultwarden</span><span class="ticker-dot">·</span>
-            <span>TCP/IP</span><span class="ticker-dot">·</span>
-            <span>Homelab</span><span class="ticker-dot">·</span>
-            <span>Network security</span><span class="ticker-dot">·</span>
-            <span>Model Context Protocol</span><span class="ticker-dot">·</span>
-            <span>Agentic AI</span><span class="ticker-dot">·</span>
-            <span>AI integration &amp; development</span><span class="ticker-dot">·</span>
-          </span>
-        </div>
-      </div>
-
-      <!-- =========================================================
-           About
-           ========================================================= -->
-      <section class="section about" id="about" aria-labelledby="about-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <span class="section-num">01 — About</span>
-            <h2 class="section-title" id="about-title">What I actually <em>build</em>.</h2>
-          </header>
-
-          <div class="about-grid">
-            <div class="about-intro reveal">
-              <p>
-                Firstly, you might actually be the first person to read this &mdash; so congrats! Besides that sad fact, I spend a lot of my time integrating AI into my homelab through agentic development: building MCP servers that let AI act as a coworker rather than a chatbot.
-              </p>
-              <p>
-                Most of it runs on a Hetzner VPS in Germany and a Proxmox hypervisor at home, hosting a self-hosted media server, an open-source Bitwarden-compatible vault, and a growing set of AI/MCP services I&rsquo;ve built myself.
-              </p>
-              <p>
-                Security is central to how I build and ship all of this. Almanac, my self-hosted long-term memory server, is a good example: it&rsquo;s exposed over MCP so any authorised AI model can access a knowledge base of me, my projects, and my preferences &mdash; the key word being <em>authorised</em>. Because MCP has to run over the public internet, I secured it with passkey authentication, with enrolment locked behind a panel reachable only over my Tailscale mesh VPN, open for a ten-minute window at a time.
-              </p>
-            </div>
-
-            <div class="about-cards reveal-children">
-              <article class="about-card">
-                <p class="about-card-label">Education</p>
-                <h3>BCIS, Cybersecurity &amp; Networks</h3>
-                <p>Auckland University of Technology — expected 2027. GPA 7.41 / 9.0.</p>
-              </article>
-
-              <article class="about-card">
-                <p class="about-card-label">Technical focus</p>
-                <h3>Auth · Networks · Linux · AI/MCP</h3>
-                <p>OAuth and role-based access, Tailscale/WireGuard meshes, Pi-hole DNS, Docker services — and now MCP servers that let AI act on that infrastructure securely.</p>
-              </article>
-
-              <article class="about-card">
-                <p class="about-card-label">Currently learning</p>
-                <h3>Network security &amp; agentic AI</h3>
-                <p>Working through network security and systems administration coursework, and expanding the homelab into agentic AI tooling — MCP servers, automation, and secure AI-to-infrastructure access.</p>
-              </article>
-
-              <article class="about-card">
-                <p class="about-card-label">Beyond the screen</p>
-                <h3>800+ hours of community service</h3>
-                <p>St John Youth and Student Volunteer Army. Awarded the Grand Prior&rsquo;s Award for leadership and contribution.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================================
-           Bio (personal — Oli to write)
-           ========================================================= -->
-      <section class="section bio" id="bio" aria-labelledby="bio-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <span class="section-num">— A bit more about me</span>
-            <h2 class="section-title" id="bio-title">Off the r&eacute;sum&eacute;.</h2>
-          </header>
-
-          <div class="bio-body reveal">
-            <p>
-              I&rsquo;m Oli, a cybersecurity and networks student at AUT in Auckland. I run a Raspberry Pi
-              homelab where I manage DNS filtering with Pi-hole, VPN access with Tailscale, and self-hosted
-              services including a Jellyfin media server, an arr stack, and Vaultwarden &mdash; all behind
-              proper access control on a private network.
-            </p>
-            <p>
-              I&rsquo;ve built a personal finance dashboard that aggregates my accounts through Akahu, New
-              Zealand&rsquo;s open banking API, into a single view. I&rsquo;m also running a VPS to start
-              hosting my own MCP servers, extending the same infrastructure work into AI tooling.
-            </p>
-            <p>
-              I&rsquo;ve also built and deployed a full-stack house points tracking app with Google OAuth
-              and role-based access control, now in use at Kingsway.
-            </p>
-            <p>
-              Outside of that I teach drums, play in a band called Last Minute, and work behind the bar at
-              Shed 16.
-            </p>
-            <p>
-              Currently looking for a cybersecurity internship where I can apply what I&rsquo;ve built at
-              home to real systems.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================================
-           Projects
-           ========================================================= -->
-      <section class="section projects" id="projects" aria-labelledby="projects-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <span class="section-num">02 — Selected work</span>
-            <h2 class="section-title" id="projects-title">Things I&rsquo;ve <em>built</em> and run.</h2>
-          </header>
-
-          <p class="section-lede reveal">
-            A few practical builds across security, networking, infrastructure, and AI integration —
-            production code, real users, and the long tail of running something yourself. Tap a card for details.
-          </p>
-
-          <div class="project-grid project-grid--featured reveal-children" style="margin-top: 2.6rem;" data-projects-grid="featured">
-            <button
-              type="button"
-              class="project-card project-card--featured project-expand"
-              aria-haspopup="dialog"
-              aria-controls="project-modal"
-              aria-label="Open project details for Almanac"
-            >
-              <span class="project-card-cta" aria-hidden="true"></span>
-              <div class="project-card-inner">
-                <span class="project-card-num">Project 01 · MCP Server</span>
-                <h3>Almanac</h3>
-                <p>
-                  A self-hosted long-term memory MCP server that gives AI models persistent, wikilinked
-                  memory about me, my projects, and my preferences — secured with passkey authentication.
-                </p>
-                <div class="project-card-tags">
-                  <span class="tag">MCP</span>
-                  <span class="tag">Server</span>
-                  <span class="tag">Memory</span>
-                </div>
-              </div>
-              <div class="project-details" hidden>
-                <p>
-                  Almanac is a long-term persistent memory MCP server for use with LLMs like Claude and
-                  ChatGPT. Every fact, project, person, or preference I mention gets recorded as a raw
-                  observation, then folded daily by a separate linting agent into prose dossier pages
-                  connected into a linked knowledge graph.
-                </p>
-                <h4>Highlights</h4>
-                <ul>
-                  <li>Self-hosted MCP server exposing a personal knowledge base to AI assistants.</li>
-                  <li>Daily linting agent folds raw observations into linked, structured pages.</li>
-                  <li>Secured with passkey authentication; enrolment is locked behind a panel reachable only over Tailscale, open for a ten-minute window at a time.</li>
-                  <li>Stack: Deno, TypeScript, SQLite (FTS5), MCP SDK, OAuth 2.1 for public clients.</li>
-                </ul>
-              </div>
-            </button>
-
-            <button
-              type="button"
-              class="project-card project-expand"
-              aria-haspopup="dialog"
-              aria-controls="project-modal"
-              aria-label="Open project details for Arena House Points Tracking web app"
-            >
-              <span class="project-card-cta" aria-hidden="true"></span>
-              <div class="project-card-inner">
-                <span class="project-card-num">Project 02 · Full-stack</span>
-                <h3>Arena House Points Tracking</h3>
-                <p>
-                  A production web app that lets primary and high schools run house-point competitions,
-                  with Google sign-in and separate access for staff, students, and admins.
-                </p>
-                <div class="project-card-tags">
-                  <span class="tag">Full-stack</span>
-                  <span class="tag">OAuth</span>
-                  <span class="tag">RBAC</span>
-                  <span class="tag">Vercel</span>
-                </div>
-              </div>
-              <div class="project-details" hidden>
-                <p>
-                  A production app for running school house-point competitions end-to-end — staff award
-                  points, students see standings, and admins manage the whole thing.
-                </p>
-                <h4>Highlights</h4>
-                <ul>
-                  <li>Built and shipped the full app to production on cloud hosting.</li>
-                  <li>Google OAuth sign-in with role-based access for staff, students, and admins.</li>
-                  <li>Stack: JavaScript / TypeScript, OAuth, Vercel.</li>
-                  <li>Live: <a href="https://arenapointstracking.vercel.app/" target="_blank" rel="noopener">arenapointstracking.vercel.app</a></li>
-                  <!-- TODO: add real scale/outcome (e.g. number of schools/users) and a repo link if public. -->
-                </ul>
-              </div>
-            </button>
-
-            <button
-              type="button"
-              class="project-card project-expand"
-              aria-haspopup="dialog"
-              aria-controls="project-modal"
-              aria-label="Open project details for self-hosted network homelab"
-            >
-              <span class="project-card-cta" aria-hidden="true"></span>
-              <div class="project-card-inner">
-                <span class="project-card-num">Project 03 · Infrastructure</span>
-                <h3>Self-Hosted Network Homelab</h3>
-                <p>
-                  Raspberry Pi infrastructure running DNS filtering, a mesh VPN, a password vault, and
-                  media services. Private by default, reachable from anywhere I trust.
-                </p>
-                <div class="project-card-tags">
-                  <span class="tag">Linux</span>
-                  <span class="tag">DNS</span>
-                  <span class="tag">WireGuard</span>
-                  <span class="tag">Docker</span>
-                </div>
-              </div>
-              <div class="project-details" hidden>
-                <p>
-                  A self-managed network built around privacy, reliability, and secure access — and real
-                  experience with the unglamorous parts of running infrastructure.
-                </p>
-                <h4>Highlights</h4>
-                <ul>
-                  <li>Pi-hole DNS filtering across the network.</li>
-                  <li>Tailscale / WireGuard mesh VPN for secure remote access, with per-service access rules.</li>
-                  <li>Vaultwarden, Jellyfin, and Syncthing running in Docker over the private VPN.</li>
-                  <li>NAS backups with user-based access control.</li>
-                  <li>Stack: Linux, Docker, DNS, WireGuard, role-based access.</li>
-                </ul>
-              </div>
-            </button>
-          </div>
-
-          <div class="projects-footer reveal">
-            <a href="projects.html" class="projects-link">See the full project list</a>
-            <a href="cv.pdf" class="btn">Download CV (PDF)</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================================
-           Skills
-           ========================================================= -->
-      <section class="section skills" id="skills" aria-labelledby="skills-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <span class="section-num">03 — Skills</span>
-            <h2 class="section-title" id="skills-title">What I <em>work with</em>.</h2>
-          </header>
-
-          <p class="section-lede reveal">
-            An honest snapshot of where I&rsquo;m at — some solid, some still growing. I&rsquo;d rather
-            list what I&rsquo;ve actually used than pad it out.
-          </p>
-
-          <div class="skills-grid reveal-children" style="margin-top: 2.6rem;">
-            <article class="skill-group">
-              <h3>Security &amp; networking</h3>
-              <ul class="skill-list">
-                <li>Authentication &amp; role-based access control</li>
-                <li>VPNs — WireGuard / Tailscale</li>
-                <li>DNS &amp; TCP/IP fundamentals</li>
-                <li>Network monitoring</li>
-              </ul>
-            </article>
-
-            <article class="skill-group">
-              <h3>AI &amp; automation</h3>
-              <ul class="skill-list">
-                <li>Model Context Protocol (MCP) servers</li>
-                <li>Agentic development workflows</li>
-                <li>LLM integration &amp; tool use</li>
-                <li>Workflow automation (n8n)</li>
-              </ul>
-            </article>
-
-            <article class="skill-group">
-              <h3>Systems &amp; tooling</h3>
-              <ul class="skill-list">
-                <li>Linux administration</li>
-                <li>Docker &amp; self-hosting</li>
-                <li>Cloud / web hosting</li>
-                <li>Full-stack development (JS / TS)</li>
-              </ul>
-            </article>
-
-            <article class="skill-group is-learning">
-              <h3>Currently learning</h3>
-              <ul class="skill-list">
-                <li>Network security (coursework)</li>
-                <li>Systems administration</li>
-                <li>Certifications — in progress</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- =========================================================
-           Contact
-           ========================================================= -->
-      <section class="section contact" id="contact" aria-labelledby="contact-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <span class="section-num">04 — Contact</span>
-          </header>
-
-          <div class="reveal">
-            <p class="contact-lede">
-              Open to cybersecurity and AI development internship, graduate, and junior roles — especially
-              anything touching auth, infrastructure, or AI integration. Auckland-based, and happy to talk
-              to anyone.
-            </p>
-            <h2 class="contact-title" id="contact-title">Let&rsquo;s <em>build</em> something.</h2>
-          </div>
-
-          <ul class="contact-channels reveal-children">
-            <li class="contact-channel">
-              <a href="mailto:oli@medwin.nz">
-                <span class="contact-channel-label">Email</span>
-                <span class="contact-channel-value">oli@medwin.nz</span>
-                <span class="contact-channel-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-            <li class="contact-channel">
-              <a href="tel:+64225320776">
-                <span class="contact-channel-label">Phone</span>
-                <span class="contact-channel-value">022 532 0776</span>
-                <span class="contact-channel-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-            <li class="contact-channel">
-              <a href="https://www.linkedin.com/in/olivermedwin/" target="_blank" rel="noopener">
-                <span class="contact-channel-label">LinkedIn</span>
-                <span class="contact-channel-value">linkedin.com/in/olivermedwin</span>
-                <span class="contact-channel-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-            <li class="contact-channel">
-              <a href="https://github.com/themedwinman" target="_blank" rel="noopener">
-                <span class="contact-channel-label">GitHub</span>
-                <span class="contact-channel-value">github.com/themedwinman</span>
-                <span class="contact-channel-arrow" aria-hidden="true"></span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container site-footer-inner">
-        <span class="footer-mark">Oli Medwin<span class="dot" aria-hidden="true"></span></span>
-        <p class="footer-note">
-          Built in Auckland. <span class="accent">Always learning.</span> &copy; <span class="js-year"></span>
-        </p>
-      </div>
-    </footer>
-
-    <div class="modal-overlay" id="project-overlay" aria-hidden="true" aria-label="Project details overlay">
-      <div
-        class="project-modal"
-        id="project-modal"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="project-modal-title"
-      >
-        <div class="project-modal-head">
-          <h2 id="project-modal-title">Project</h2>
-          <button type="button" class="modal-close" id="project-modal-close" aria-label="Close project details">×</button>
-        </div>
-        <div class="project-modal-body" id="project-modal-body"></div>
-      </div>
+  <div class="hero">
+    <div>
+      <h1>Kia ora, I'm <em>Oli.</em></h1>
+      <p class="lede">I'm a Cybersecurity and Networks student at AUT, spending the summer in Hastings doing security work at Fingermark. Outside of that I run a frankly unreasonable amount of self-hosted stuff, play drums, and pour beers.</p>
+      <p>Firstly, you might actually be the first person to read this... so congrats! Besides that really sad fact, have a look around. The good stuff is further down, and so is my email.</p>
+      <div class="links"><a href="#projects">Projects</a><a href="#uni">Grades</a><a href="cv.pdf">CV</a></div>
     </div>
+    <aside class="now">
+      <dl>
+        <dt>Job</dt><dd><strong>Security intern at Fingermark</strong><br>until February, then back to uni</dd>
+        <dt>Degree</dt><dd>BCIS at AUT, done end of 2027<br>GPA 7.62 / 9 (pretty stoked with that)</dd>
+        <dt>Cert</dt><dd>CCNA: SRWE</dd>
+        <dt>Email</dt><dd><a href="mailto:oli@medwin.nz">oli@medwin.nz</a></dd>
+      </dl>
+    </aside>
+  </div>
 
-    <script defer src="script.js"></script>
-    <script type="module" src="projects-data.js"></script>
-  </body>
+  <section class="block" id="projects">
+    <h2>Projects</h2>
+    <div>
+      <p class="intro">Here's what I've been building. Full disclosure: I don't write most of the code myself. Claude and Codex do the typing, and I do the deciding: what gets built, how it's locked down, and what the AI is (and very much isn't) allowed to touch. AI as a coworker rather than a chatbot. A coworker who never takes a lunch break and sometimes needs to be told no.</p>
+      <ol class="work">
+        <li><div class="no">01</div><div><h3>Forge</h3><p>My own deployment manager. Claude can ask Forge to put a new app live on my private network, and it just... does it. Putting anything on the public internet needs my passkey though. Trust, but verify.</p></div><div class="meta"><span>2026</span><span>Docker, Caddy, Cloudflare, Gitea</span></div></li>
+        <li><div class="no">02</div><div><h3>Almanac</h3><p>My self-hosted long-term memory server. Every AI I use reads and writes the same knowledge base about me, my projects and my preferences, so Claude on my phone knows what Codex did on my server yesterday. Any authorised AI can use it, the key word there being authorised: it's locked behind passkeys, and new ones can only be enrolled from inside my Tailscale network, ten minutes at a time. It knows more about me than my mum does, so it had better be secure.</p></div><div class="meta"><span>2026</span><span>Deno, SQLite, MCP</span></div></li>
+        <li><div class="no">03</div><div><h3>Tally</h3><p>The app that runs my life. To-do list, notes, groceries with live PAK'nSAVE and Woolworths prices, meal plans, budget and uni grades, all in one place, on the web and on my phone. It's also how I know exactly how much I'm overpaying for cheese.</p></div><div class="meta"><span>2026</span><span>SvelteKit, SQLite, Kotlin</span></div></li>
+        <li><div class="no">04</div><div><h3>Homelab</h3><p>An old gaming PC that got promoted to Proxmox server, a VPS in Germany and a Raspberry Pi, all tied together with Tailscale. Between them they run my media server, my password vault, Gitea, a Minecraft server, and the box my AI agents live on. My power bill has opinions.</p></div><div class="meta"><span>2025 to now</span><span>Proxmox, LXC, Tailscale</span></div></li>
+        <li><div class="no">05</div><div><h3>Arbiter and Astrolabe</h3><p>Two bots that look after my Gmail so I don't have to. Arbiter sorts my inbox every hour. Astrolabe spots bookings and invites and puts them in my calendar. Yes, I name all my projects after old Greek and Roman things. No, I won't be stopping.</p></div><div class="meta"><span>2026</span><span>Python, systemd</span></div></li>
+        <li><div class="no">06</div><div><h3>Cadence</h3><p>Keeps track of where each of my drum students is up to, so I don't have to remember who's still dodging their paradiddles.</p></div><div class="meta"><span>2026</span><span>SvelteKit, Android</span></div></li>
+        <li><div class="no">07</div><div><h3><a href="https://physics.medwin.nz">NCEA Prep</a></h3><p>Physics and calculus practice I built for my brother before his NCEA exams. He'd tell you it's a lot of physics. I'd tell you that's the point.</p></div><div class="meta"><span>2026</span><span>Next.js, Supabase</span></div></li>
+      </ol>
+      <p class="more">Smaller ones: Abacus, a finance dashboard that tells me where my money went (mostly petrol). Trumps, a scorekeeper for card games, built to settle family arguments about 500. A Minecraft server panel. And a house points app for Kingsway School.</p>
+    </div>
+  </section>
+
+  <section class="block" id="uni">
+    <h2>Uni</h2>
+    <div>
+      <p class="intro">I'm doing a Bachelor of Computer and Information Sciences at AUT, majoring in Cybersecurity and Networks. 2026 was a good year. Semester two was my best one yet, and I'm going to keep bringing it up.</p>
+      <div class="gpa-top">
+        <div><strong>7.62</strong><span>GPA overall, out of 9</span></div>
+        <div><strong>7.88</strong><span>GPA in 2026, up from 7.38 in 2025</span></div>
+        <div class="hi"><strong>8.25</strong><span>GPA in semester two, 2026</span></div>
+      </div>
+      <div class="sems">
+        <div class="sem" style="--g:8.5"><span class="v">8.50</span><div class="bar"></div></div>
+        <div class="sem" style="--g:6.25"><span class="v">6.25</span><div class="bar"></div></div>
+        <div class="sem" style="--g:7.5"><span class="v">7.50</span><div class="bar"></div></div>
+        <div class="sem hi" style="--g:8.25"><span class="v">8.25</span><div class="bar"></div></div>
+      </div>
+      <div class="sem-l"><span>2025, sem 1</span><span>2025, sem 2</span><span>2026, sem 1</span><span>2026, sem 2</span></div>
+      <table class="papers">
+        <caption>2026, semester two</caption>
+        <tr><td class="c">COMP607</td><td>Information Security Technologies</td><td class="g top">A+</td></tr>
+        <tr><td class="c">COMP517</td><td>Data Analysis</td><td class="g top">A+</td></tr>
+        <tr><td class="c">COMP604</td><td>Operating Systems</td><td class="g">A</td></tr>
+        <tr><td class="c">INFS502</td><td>Digital Services in Information Technology</td><td class="g">A-</td></tr>
+      </table>
+      <table class="papers">
+        <caption>2026, semester one</caption>
+        <tr><td class="c">COMP609</td><td>Network and System Administration</td><td class="g top">A+</td></tr>
+        <tr><td class="c">ENEL611</td><td>Computer Network Applications</td><td class="g">A</td></tr>
+        <tr><td class="c">INFS603</td><td>Needs Analysis, Acquisition and Training</td><td class="g">A-</td></tr>
+        <tr><td class="c">COMP613</td><td>Combinatorics and Graph Theory</td><td class="g">B+</td></tr>
+      </table>
+      <p class="small">Five A+ grades so far. I've also got my CCNA: Switching, Routing and Wireless Essentials, which is a long way of saying I know how your packets get from A to B.</p>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2>Work</h2>
+    <ul class="jobs">
+      <li><span class="when">Nov 2026 to Feb 2027</span><div><strong>Security intern, Fingermark</strong><span class="d">Hastings. I'm working through findings from past penetration tests and fixing them properly: write up the fix, get it reviewed, build it, prove it works, ship it. Getting paid to close holes other people found is very satisfying.</span></div></li>
+      <li><span class="when">Ongoing</span><div><strong>Drum teacher</strong><span class="d">A handful of students, from their first beat through to Back in Black. Parents, I'm sorry about the noise.</span></div></li>
+      <li><span class="when">Ongoing</span><div><strong>Bartender, Shed 16</strong><span class="d">Kaukapakapa, on weekends. A different kind of bar to the ones in my GPA chart.</span></div></li>
+    </ul>
+  </section>
+
+  <!-- LinkedIn: paste LinkedIn's "Embed this post" iframe in a <section class="block"> here once a post is picked. -->
+
+  <section class="block">
+    <h2>Other things</h2>
+    <div class="prose">
+      <p>I'm a drummer with music out on all the major streaming platforms. I play in a band called Last Minute and on the roster at church, which keeps me humble and on time. Mostly on time.</p>
+      <p>I've also mixed live sound for years, mostly on an Allen &amp; Heath SQ6, so at gigs I'm usually the guy at the back with his arms folded, nodding.</p>
+      <p>And I've done 800+ hours of volunteering with St John Youth and the Student Volunteer Army, which earned me the Grand Prior's Award. Still the fanciest-sounding thing I own.</p>
+    </div>
+  </section>
+
+  <footer class="contact" id="contact">
+    <div>
+      <h2>Say hi at <a href="mailto:oli@medwin.nz">oli@medwin.nz</a></h2>
+      <p class="sub">Jobs, projects, drum lessons, it all lands in the same inbox. Arbiter sorts it, I reply.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/themedwinman">GitHub</a><span>themedwinman</span></li>
+      <li><a href="https://www.linkedin.com/in/olivermedwin/">LinkedIn</a><span>olivermedwin</span></li>
+      <li><a href="cv.pdf">CV</a><span>PDF</span></li>
+    </ul>
+  </footer>
+</div>
+</body>
 </html>
